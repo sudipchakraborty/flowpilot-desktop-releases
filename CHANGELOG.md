@@ -2,6 +2,11 @@
 
 These notes are public. The release script copies the matching section to each release.
 
+## 0.2.1
+
+- FlowPilot now updates itself. When it starts, it checks for a new version, installs it and reopens before you sign in. Your workspaces stay in place.
+- Version 0.2.0 asks once more: select **Update now** to get this version.
+
 ## 0.2.0
 
 - Sign in on another PC with the same username and password. On the original PC, open **Edit → Project sync**, select **Allow sign-in from other PCs**, then **Save and sync**. On the other PC, select **Open synced workspace…**.
