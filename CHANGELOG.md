@@ -2,6 +2,12 @@
 
 These notes are public. The release script copies the matching section to each release.
 
+## 0.2.3
+
+- FlowPilot no longer downloads or replaces its own program file. When a new version is available, **Download installer** opens the installer link in your browser.
+- To update, close FlowPilot and open **FlowPilot-Setup.msi**. Your workspaces stay in place.
+- Earlier versions are not offered this update. Install it once by hand.
+
 ## 0.2.2
 
 - **Sync now** and **Save and sync** show a progress bar, then tell you whether your project is synced or why it is not.
