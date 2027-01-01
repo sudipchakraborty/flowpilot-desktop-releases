@@ -2,6 +2,12 @@
 
 These notes are public. The release script copies the matching section to each release.
 
+## 0.2.2
+
+- **Sync now** and **Save and sync** show a progress bar, then tell you whether your project is synced or why it is not.
+- **Sync now** also works while an automatic check is running and includes your latest changes.
+- The version appears in the startup, sign-in and main window titles, and in the desktop icon's name. The icon is renamed after each automatic update.
+
 ## 0.2.1
 
 - FlowPilot now updates itself. When it starts, it checks for a new version, installs it and reopens before you sign in. Your workspaces stay in place.
